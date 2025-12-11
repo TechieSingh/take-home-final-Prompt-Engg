@@ -23,10 +23,10 @@ wheels/
 .installed.cfg
 *.egg
 
-# Results and outputs
-results/*.png
-results/*.json
-!results/.gitkeep
+# Results and outputs (included for submission)
+# results/*.png
+# results/*.json
+# !results/.gitkeep
 
 # IDE
 .vscode/
