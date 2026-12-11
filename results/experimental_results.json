@@ -1,35 +1,35 @@
 {
   "training": {
     "num_episodes": 200,
-    "final_reward": 297.09515873015874,
-    "avg_reward": 349.92092579365084,
-    "final_correct_rate": 0.8,
-    "avg_correct_rate": 0.5155,
-    "final_progress": 0.2333333333333333,
-    "avg_progress": 0.2644166666666667
+    "final_reward": 520.61,
+    "avg_reward": 360.97526071428575,
+    "final_correct_rate": 0.9,
+    "avg_correct_rate": 0.504,
+    "final_progress": 0.46666666666666673,
+    "avg_progress": 0.2740833333333333
   },
   "evaluation": {
-    "avg_reward": 347.2233777777778,
-    "avg_correct_rate": 0.48800000000000004,
-    "avg_progress": 0.2663333333333333,
+    "avg_reward": 402.4329047619048,
+    "avg_correct_rate": 0.5720000000000001,
+    "avg_progress": 0.3,
     "avg_steps": 20.0,
-    "std_reward": 170.28519881145655
+    "std_reward": 164.05034767866252
   },
   "system_statistics": {
     "training_episodes": 250,
     "evaluation_episodes": 50,
     "q_learning": {
-      "q_table_size": 125,
+      "q_table_size": 123,
       "exploration_rate": 0.07339156434523345,
       "total_episodes": 250,
-      "avg_reward": 349.3814161904762,
+      "avg_reward": 369.26678952380956,
       "avg_episode_length": 20.0
     },
     "reinforce": {
       "total_episodes": 250,
-      "avg_reward": 196.79335714285716,
-      "policy_entropy": 1.6086723775339102,
-      "theta_norm": 0.4608234288644058
+      "avg_reward": 223.67725396825398,
+      "policy_entropy": 1.6079470039717243,
+      "theta_norm": 0.4692670539065994
     },
     "performance_analyzer": {
       "total_analyses": 750,
@@ -39,67 +39,67 @@
   },
   "baselines": {
     "random": {
-      "avg_reward": 87.17600000000002,
-      "avg_correct": 0.5199999999999999,
-      "avg_progress": 0.27466666666666667
+      "avg_reward": 89.352,
+      "avg_correct": 0.494,
+      "avg_progress": 0.2693333333333333
     },
     "fixed": {
-      "avg_reward": 89.03199999999998,
-      "avg_correct": 0.512,
-      "avg_progress": 0.26899999999999996
+      "avg_reward": 90.78,
+      "avg_correct": 0.524,
+      "avg_progress": 0.2696666666666667
     }
   },
   "statistical_analysis": {
     "rl_reward_ci": [
-      268.0865099953024,
-      362.82253721626347
+      309.0162548995052,
+      400.54591350425227
     ],
     "rl_correct_ci": [
-      0.48800000000000004,
-      0.48800000000000004
+      0.5720000000000001,
+      0.5720000000000001
     ],
     "vs_random": {
-      "rl_mean": 315.4545236057829,
+      "rl_mean": 354.78108420187874,
       "rl_ci": [
-        268.0865099953024,
-        362.82253721626347
+        309.0162548995052,
+        400.54591350425227
       ],
-      "baseline_mean": 87.17600000000002,
+      "baseline_mean": 89.352,
       "baseline_ci": [
-        69.8729053329118,
-        104.47909466708823
+        74.0362326280905,
+        104.6677673719095
       ],
-      "improvement": 261.85936909904433,
+      "improvement": 297.0600369346838,
       "t_test": {
-        "t_statistic": 9.096732066261314,
-        "p_value": 1.1042033455317635e-14,
+        "t_statistic": 11.05270934185411,
+        "p_value": 6.388055161640036e-19,
         "significant": "True",
-        "mean_diff": 228.2785236057829
+        "mean_diff": 265.4290842018787
       }
     },
     "vs_fixed": {
-      "rl_mean": 315.4545236057829,
+      "rl_mean": 354.78108420187874,
       "rl_ci": [
-        268.0865099953024,
-        362.82253721626347
+        309.0162548995052,
+        400.54591350425227
       ],
-      "baseline_mean": 89.03199999999998,
+      "baseline_mean": 90.78,
       "baseline_ci": [
-        72.3658399778036,
-        105.69816002219636
+        74.73622770704507,
+        106.82377229295493
       ],
-      "improvement": 254.3158904728446,
+      "improvement": 290.8141487132394,
       "t_test": {
-        "t_statistic": 9.061400074671257,
-        "p_value": 1.31703390374248e-14,
+        "t_statistic": 10.939758498281686,
+        "p_value": 1.1188339490145347e-18,
         "significant": "True",
-        "mean_diff": 226.42252360578294
+        "mean_diff": 264.0010842018787
       }
     },
     "convergence_test": {
-      "early_rewards": 362.60108571428566,
-      "late_rewards": 338.04012698412697,
-      "improvement": -24.56095873015869
+      "early_rewards": 360.4944714285714,
+      "late_rewards": 371.8673936507937,
+      "improvement": 11.372922222222314
     }
   }
 }
